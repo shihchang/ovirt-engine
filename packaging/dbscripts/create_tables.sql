@@ -3108,6 +3108,14 @@ ALTER TABLE ONLY disk_lun_map
 
 
 --
+-- Name: disk_lun_map disk_lun_map_lun_id_unique; Type: CONSTRAINT; Schema: public; Owner: engine
+--
+
+ALTER TABLE ONLY disk_lun_map 
+    ADD CONSTRAINT disk_lun_map_lun_id_unique UNIQUE (lun_id);
+
+
+--
 -- Name: disk_profiles disk_profiles_pkey; Type: CONSTRAINT; Schema: public; Owner: engine
 --
 
